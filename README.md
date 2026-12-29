@@ -14,7 +14,7 @@ export AGENTS_GATEWAY_KEY=sk-...        # your personal key
 python smoke_test.py
 ```
 
-You should see `SMOKE TEST PASSED` plus a link to your very first trace. If you don't, post in the course channel *before* the first class — session 1 assumes this works.
+You should see `SMOKE TEST PASSED` plus a link to your very first trace. If you don't, post on the course Ed board (via Canvas) *before* the first class — session 1 assumes this works.
 
 ## What's in here
 
