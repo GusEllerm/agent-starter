@@ -55,3 +55,5 @@ The agent file, `PREDICTION.md`, and `WRITEUP.md` (≤200 words): what failed fi
 ## Stretch (optional, ungraded)
 
 Give your agent a budget guard: count tokens per run (the gateway returns usage on every call) and make the agent stop itself with a `FINAL: out of budget` once it crosses a limit you set. This is week 3's material arriving early — you will meet the course's governor from the other side.
+
+**The cost challenge, continued.** The reference agent passes the lab-2 check in about 3,800 tokens. Getting under 2,000 takes actual surgery: truncate what an OBSERVATION feeds back, stop re-reading files the agent has already seen, make the system prompt earn each line. Record your best in the writeup — and remember Wednesday's bake-off breaks ties by spend: six-for-six cheap beats six-for-six expensive.

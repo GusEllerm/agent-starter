@@ -50,3 +50,5 @@ Graded on a working agent, a postmortem that matches the trace, and calibration 
 ## Stretch (optional, ungraded)
 
 Add a second tool — `read_file(name)`, restricted to the lab directory — and a task that needs both tools in sequence ("multiply the number in data.txt by 437"). If you do, note in your writeup what changed in your system prompt to make the model chain them. This is week 2's material arriving early.
+
+**The cost challenge.** Passing is the lab; passing cheaply is the harder lab. A first working agent usually spends 1,000–4,000 tokens on the lab check — the trace prices every call, so add them up. The course reference does it in about 800. Get the same PASS under 500: a leaner system prompt, fewer turns, less history resent on each call. Every token has a job or it goes, and there is always a lower number. Record your best in the writeup; week 3 is about budgets, and you will be glad you played.
