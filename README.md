@@ -6,10 +6,11 @@ Your starting point for [CMSC 35370](https://agents4science.github.io/2027/). Yo
 
 1. **Install** Python 3.11+ and [Docker Desktop](https://docs.docker.com/desktop/).
 2. **Get your gateway key** (sent to you by email; one per student — treat it like a password).
-3. Clone this repo, then:
+3. Clone this repo. On Ubuntu, including WSL2, run `sudo apt update && sudo apt install -y python3-venv`. Then, in the repo folder:
 
 ```bash
-pip install -r requirements.txt
+python3 -m venv .venv && source .venv/bin/activate
+pip install -r requirements.txt && pip install -e .
 export AGENTS_GATEWAY_KEY=sk-...        # your personal key
 python smoke_test.py
 ```
