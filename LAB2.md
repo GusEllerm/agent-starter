@@ -27,6 +27,8 @@ Update your system prompt to list all three tools and — this part you will hav
 
 **Never run model-written code outside the sandbox.** Not for debugging, not once, not "just this line." Week 6 is dedicated to what happens to people who do.
 
+One wrinkle you must handle: in the bake-off, your whole agent already runs inside the course sandbox (no network, read-only, resource-capped), where docker does not exist. The harness sets `AGENTS_SANDBOXED=1` there — when you see it, `run_python` may execute directly (`subprocess.run([sys.executable, "-"], ...)`) because the jail is already around you. On your laptop that variable is never set, and the docker path is the only acceptable one.
+
 ## Before your first run: the prediction
 
 `lab2/PREDICTION.md` in your work repo, two sentences, before anything executes: where does the three-tool agent fail first (dispatch? the model inventing a fourth tool? XML parsing? Docker?), and what will the lab cost in tokens. Your week-1 miss is your calibration data; use it.
