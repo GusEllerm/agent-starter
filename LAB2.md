@@ -47,6 +47,7 @@ The agent file, `PREDICTION.md`, and `WRITEUP.md` (≤200 words): what failed fi
 
 ## Practical notes
 
+- Models often quote the code argument — `ACTION: run_python("print(1)")` — and if you pass the quoted string straight to Python, it evaluates a string literal and prints nothing. Decide how your parser treats this; it is a parsing decision, not a model bug, and your trace will show you the moment it bites.
 - `docker pull python:3.11-slim` before studio, not during it; the room's network at 3:20pm is a shared resource.
 - The arXiv API throttles: one request per three seconds is polite and sufficient. If your agent loops on search, that's your stop-condition lesson back for a second visit.
 - Budget: well under $1. The expensive failure mode is a chain that re-searches instead of reusing its observations — watch the trace.
